@@ -1,6 +1,6 @@
-# UKMT IMC Practice Pack
+# Practice hub
 
-This repository hosts a password-protected practice pack for the UKMT Intermediate Mathematical Challenge.
+This repository hosts a password-protected practice hub. The first section is a UKMT Intermediate Mathematical Challenge practice pack.
 
 ## Open the page
 
