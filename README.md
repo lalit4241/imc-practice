@@ -1,6 +1,6 @@
-# Practice hub
+# Intelligence Hub
 
-This repository hosts a password-protected practice hub. The first section is a UKMT Intermediate Mathematical Challenge practice pack.
+This repository hosts a password-protected Intelligence Hub. The first section is a UKMT Intermediate Mathematical Challenge practice pack.
 
 ## Open the page
 
